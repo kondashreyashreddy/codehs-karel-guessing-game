@@ -5,3 +5,5 @@ The Karel Guessing Game is a simulation where the user will have 3 chances to de
 This program was created in CodeHS as program type "UltraKarel"
 ## Program Creation Date
 This program created on September 21st of 2026 at 9:32pm in CodeHS
+## Disclaimer
+I am not affiliated with CodeHS. This project is intended to be a side project and as such is not affiliated with any of the above organizations.
